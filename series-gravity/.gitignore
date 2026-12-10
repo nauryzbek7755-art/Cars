@@ -1,0 +1,7 @@
+node_modules/
+build_v/
+build_r/
+out/
+vcache/
+checks/
+.env
