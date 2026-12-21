@@ -22,7 +22,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 13 | ✅ Et si tu tombais dans un trou sans fond ? ★★ | « Tu tombes depuis 3 minutes. Et ça ne fait que commencer. » | Vitesse limite, temps, peur, fin. | Le suspense de la chute. |
 | 14 | ✅ Et si un moustique faisait ta taille ? ★★ | « Il est devant ta porte. Et il a soif. » | Biologie, vol, combat. | Monstre + science. |
 | 15 | ✅ Et si tu pouvais revivre la même journée à l'infini ? ★★ | « 7 h 00. Encore. Pour la 412e fois. » | Tu apprends tout, puis tu deviens fou. | Twist de boucle. |
-| 16 | Et si tu ne clignais plus des yeux ? ★★ | « 10 secondes. Tes yeux commencent à brûler. » | Sécheresse, douleur, vision. | Le spectateur cligne en regardant. |
+| 16 | ✅ Et si tu ne clignais plus des yeux ? ★★ | « 10 secondes. Tes yeux commencent à brûler. » | Sécheresse, douleur, vision. | Le spectateur cligne en regardant. |
 | 17 | Et si tu avais une mémoire parfaite ? ★★ | « Tu te souviens de chaque seconde depuis tes 3 ans. » | Super-pouvoir, puis fardeau (cas réels d'hypermnésie). | Pouvoir rêvé avec un twist. |
 | 18 | Et si ta voix devenait celle de ton pire ennemi ? ★ | « Tu ouvres la bouche… et c'est SA voix. » | Situations absurdes. | Humour. |
 | 19 | Et si tu ne pouvais plus avoir froid ? ★★ | « Tu sors en t-shirt à –20 °C. Et tu souris. » | Danger caché : plus d'alerte du corps. | Twist de survie. |
