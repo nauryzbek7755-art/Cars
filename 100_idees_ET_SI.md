@@ -47,7 +47,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 38 | Et si les humains pouvaient hiberner ? ★ | « Novembre : tout le pays s'endort. » | Biologie, société. | Original. |
 | 39 | Et si tu ne pouvais manger qu'un seul aliment ? ★★ | « Tu as choisi les pâtes. Mauvaise idée. » | Carences, corps. | Choix personnel. |
 | 40 | ✅ Et si la gravité s'arrêtait 5 secondes ? ★★ | « Seconde 1 : tu flottes. Seconde 5 : tout retombe. » | Chaos physique. | Court et intense. |
-| 41 | Et si on voyait le Wi-Fi ? ★★ | « Ta chambre est remplie de vagues lumineuses. » | Ondes, routeurs, villes. | Visuel unique. |
+| 41 | ✅ Et si on voyait le Wi-Fi ? ★★ | « Ta chambre est remplie de vagues lumineuses. » | Ondes, routeurs, villes. | Visuel unique. |
 | 42 | ✅ Et si tu vivais sur Mars pendant 1 mois ? ★★ | « Jour 1 : tu pèses 38 % de ton poids. » | Corps, radiation, solitude. | Science + aventure. |
 | 43 | Et si tout le monde avait le même visage ? ★ | « Ta mère, ton prof, le boulanger : même visage. » | Société, identité. | Bizarre. |
 | 44 | Et si tu restais 24 h dans le noir total ? ★★ | « Heure 6 : tu commences à voir des choses. » | Hallucinations, perception. | Frisson. |

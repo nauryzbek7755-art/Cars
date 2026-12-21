@@ -1,0 +1,10 @@
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(drone(3.5,120),0.5,0.3); place(ding(1318),wfn(0,'wi'),0.5)
+place(rise(1.4),S[1],0.4); place(ding(1046),wfn(1,'ondes'),0.5)
+place(click(),wfn(2,'box'),0.6); [place(ding(1568),wfn(2,'pulse')+k*0.25,0.2) for k in range(3)]
+place(thud(60,0.5),wfn(3,'murs'),0.7); place(hiss(1.2),wfn(3,'absorbent'),0.3); place(glitch(),wfn(3,'meurt'),0.5)
+place(drone(2.5,100),S[4]+0.3,0.3); place(ding(988),wfn(4,'frequence'),0.4); [place(tick(1800),wfn(4,'tourne')+k*0.3,0.3) for k in range(5)]; place(glitch(),wfn(4,'rame'),0.5)
+[place(pop(),wfn(5,w),0.5) for w in ['radio','tele','gps']]; place(rise(1.0),wfn(5,'milliers'),0.4)
+place(rise(1.4),wfn(6,'corps'),0.4); place(ding(784),wfn(6,'brille'),0.5)
+place(pop(),wfn(7,'bonne'),0.5); place(thud(80,0.4),wfn(7,'cuire'),0.6)
+place(glitch(),wfn(8,'mauvaise'),0.4); place(thud(45,0.8),wfn(8,'voisin'),0.9)
