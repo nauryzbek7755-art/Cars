@@ -29,7 +29,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 20 | ✅ Et si les animaux pouvaient parler pendant 1 heure ? ★★ | « Ton chat ouvre la bouche : “Il faut qu'on parle.” » | Chat, chien, pigeon… révélations. | Drôle et mignon. |
 | 21 | Et si tu étais la dernière personne à savoir lire ? ★ | « Panneaux, menus, messages : personne ne comprend. Sauf toi. » | Pouvoir et responsabilité. | Concept original. |
 | 22 | ✅ Et si on pouvait acheter du temps ? ★★ | « 1 heure de vie = 50 €. Les riches vivent 300 ans. » | Société, inégalités, choix. | Question morale. |
-| 23 | Et si tu ne pouvais parler que 100 mots par jour ? ★★ | « 7 h 01 : tu as déjà utilisé 12 mots. » | Choisir chaque mot. | Compteur qui baisse. |
+| 23 | ✅ Et si tu ne pouvais parler que 100 mots par jour ? ★★ | « 7 h 01 : tu as déjà utilisé 12 mots. » | Choisir chaque mot. | Compteur qui baisse. |
 | 24 | Et si ton reflet ne suivait plus tes gestes ? ★★ | « Tu lèves la main. Ton reflet, non. » | Horreur légère. | Frisson. |
 | 25 | Et si tu sautais d'un avion sans parachute… mais dans l'eau ? ★★ | « 4 000 mètres. Pas de parachute. Une piscine en bas. » | Physique de l'impact. | Suspense jusqu'à l'impact. |
 | 26 | Et si tu perdais ton odorat ? ★ | « Ton plat préféré n'a plus aucun goût. » | Goût, danger (fumée, gaz), émotions. | Fait méconnu. |
