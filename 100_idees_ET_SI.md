@@ -19,8 +19,8 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 10 | ✅ Et si tu ne mangeais que des fast-foods pendant 30 jours ? ★★★ | « Jour 1 : tu es au paradis. Jour 9 : ton foie n'est pas d'accord. » | Effets jour par jour, basé sur des expériences réelles. | Dégoût et curiosité. |
 | 11 | ✅ Et si tu te réveillais dans le corps de ton prof ? ★★ | « Réveil. Tu as 47 ans, une cravate, et 32 copies à corriger. » | Journée vue de l'autre côté. | Relatable, humour. |
 | 12 | ✅ Et si les réseaux sociaux s'éteignaient pour toujours ? ★★ | « Minuit : TikTok, Insta, Snap… écran noir. » | Semaine 1 panique, mois 1 retour au réel. | Proche du quotidien des 16–25. |
-| 13 | Et si tu tombais dans un trou sans fond ? ★★ | « Tu tombes depuis 3 minutes. Et ça ne fait que commencer. » | Vitesse limite, temps, peur, fin. | Le suspense de la chute. |
-| 14 | Et si un moustique faisait ta taille ? ★★ | « Il est devant ta porte. Et il a soif. » | Biologie, vol, combat. | Monstre + science. |
+| 13 | ✅ Et si tu tombais dans un trou sans fond ? ★★ | « Tu tombes depuis 3 minutes. Et ça ne fait que commencer. » | Vitesse limite, temps, peur, fin. | Le suspense de la chute. |
+| 14 | ✅ Et si un moustique faisait ta taille ? ★★ | « Il est devant ta porte. Et il a soif. » | Biologie, vol, combat. | Monstre + science. |
 | 15 | Et si tu pouvais revivre la même journée à l'infini ? ★★ | « 7 h 00. Encore. Pour la 412e fois. » | Tu apprends tout, puis tu deviens fou. | Twist de boucle. |
 | 16 | Et si tu ne clignais plus des yeux ? ★★ | « 10 secondes. Tes yeux commencent à brûler. » | Sécheresse, douleur, vision. | Le spectateur cligne en regardant. |
 | 17 | Et si tu avais une mémoire parfaite ? ★★ | « Tu te souviens de chaque seconde depuis tes 3 ans. » | Super-pouvoir, puis fardeau (cas réels d'hypermnésie). | Pouvoir rêvé avec un twist. |

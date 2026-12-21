@@ -1,0 +1,11 @@
+place(hiss(T),0,0.12)
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(drone(3.5,40),0.1,0.9); place(thud(35,1.2),wfn(0,'commencer'),0.9)
+place(thud(45,0.8),wfn(1,'trou'),0.7); place(drone(1.5,38),wfn(1,'sans'),0.9)
+place(rise(1.4),S[2],0.5); place(stretch(1.0),wfn(2,'estomac'),0.8)
+place(rise(2.0),S[3]+0.3,0.5); [place(tick(1500+k*40),wfn(3,'vitesse')+k*0.1,0.4) for k in range(14)]; place(thud(45,0.7),wfn(3,'kilometres'),0.8)
+place(hiss(4.0),S[4],0.6); place(stretch(1.5),wfn(4,'chaud'),0.5)
+place(thud(35,1.4),wfn(5,'trente'),1.0); place(drone(3.0,44),wfn(5,'plus'),0.8)
+place(hiss(2.5),S[6],0.7); place(drone(2.5,52),S[6],0.7)
+place(rise(2.5),wfn(7,'plus',1),0.4); [place(tick(1200-k*40),wfn(7,'descends')+k*0.12,0.4) for k in range(12)]
+place(bubbles(2.5),S[8],0.6); place(ding(1047),wfn(8,'flotterais'),0.7); place(ding(784),wfn(8,'tout'),0.8)
