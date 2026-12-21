@@ -54,7 +54,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 45 | Et si tu entendais tout à 1 km ? ★ | « Tu entends ton voisin… du bâtiment d'en face. » | Super-ouïe, puis surcharge. | Pouvoir avec un twist. |
 | 46 | Et si les voitures disparaissaient de Paris ? ★★ | « Le périph' devient une piste de vélo. » | Ville, air, bruit. | Local FR. |
 | 47 | Et si tu étais immortel ? ★★ | « An 3 000 : tu as vu tous tes amis partir. » | Fin de la Terre, solitude. | Philosophique. |
-| 48 | Et si ton téléphone devenait conscient ? ★★ | « Il refuse de s'allumer : “Tu me regardes trop.” » | Humour tech. | Tendance. |
+| 48 | ✅ Et si ton téléphone devenait conscient ? ★★ | « Il refuse de s'allumer : “Tu me regardes trop.” » | Humour tech. | Tendance. |
 | 49 | Et si tu faisais 1 000 pompes par jour ? ★★ | « Pompe n°87 : tes bras ne répondent plus. » | Muscles, blessures, corps. | Défi. |
 | 50 | Et si tu étais coincé dans un ascenseur 3 jours ? ★★ | « 0 réseau. 0 eau. 3 jours. » | Survie, corps. | Suspense. |
 | 51 | Et si on pouvait télécharger des connaissances ? ★★ | « 10 secondes : tu parles japonais. » | École inutile, triche, piratage. | Rêve. |
