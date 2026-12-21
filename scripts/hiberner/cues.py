@@ -1,0 +1,10 @@
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(ding(784),wfn(0,'vingt'),0.5); [place(click(),wfn(0,"s'endort")+k*0.12,0.4) for k in range(6)]; place(drone(2.0,55),wfn(0,'pour'),0.4)
+place(hiss(1.6),S[1],0.2); place(ding(1046),wfn(1,'hiberner'),0.5)
+[place(pop(),S[2]+0.3+k*0.12,0.4) for k in range(12)]; place(stretch(1.2),wfn(2,'dix'),0.4); place(ding(1318),wfn(2,'reserve'),0.4)
+[place(heart(),S[3]+k*0.83,0.7) for k in range(4)]; place(heart(),wfn(3,'cinq'),0.8)
+place(drone(3.5,45),S[4],0.4); [place(bubbles(0.6),wfn(4,'tu')+k*1.8,0.4) for k in range(2)]
+place(drone(3.0,40),S[5],0.3); place(thud(60,0.5),wfn(5,'tiers'),0.6); place(pop(),wfn(5,'sans'),0.5)
+[place(thud(80,0.3),wfn(6,w),0.7) for w in ['chauffage','bouchons','factures']]; place(hiss(2.0),wfn(6,'les'),0.3)
+[place(ding(1568),wfn(7,'mars')+k*0.12,0.5) for k in range(8)]; place(rise(1.5),wfn(7,'huit')-0.5,0.4); place(thud(40,0.8),wfn(7,'affamees'),0.8)
+[place(pop(),S[8]+0.3+k*0.1,0.35) for k in range(15)]; place(ding(523),wfn(8,'lus'),0.6)

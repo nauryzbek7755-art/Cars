@@ -44,7 +44,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 35 | Et si tu ne pouvais plus oublier ? ★ | « Chaque gêne de ta vie, en 4K, pour toujours. » | Variante psychologique de la mémoire parfaite. | Relatable. |
 | 36 | Et si tu gagnais 100 millions demain ? ★★ | « 9 h 12 : ton compte affiche 100 000 000 €. » | Ce qui arrive vraiment aux gagnants. | Rêve + twist. |
 | 37 | ✅ Et si tu pouvais parler à toi-même à 10 ans ? ★★ | « Il te regarde et demande : “On est riche ?” » | Émotion, conseils. | Émotion forte. |
-| 38 | Et si les humains pouvaient hiberner ? ★ | « Novembre : tout le pays s'endort. » | Biologie, société. | Original. |
+| 38 | ✅ Et si les humains pouvaient hiberner ? ★ | « Novembre : tout le pays s'endort. » | Biologie, société. | Original. |
 | 39 | ✅ Et si tu ne pouvais manger qu'un seul aliment ? ★★ | « Tu as choisi les pâtes. Mauvaise idée. » | Carences, corps. | Choix personnel. |
 | 40 | ✅ Et si la gravité s'arrêtait 5 secondes ? ★★ | « Seconde 1 : tu flottes. Seconde 5 : tout retombe. » | Chaos physique. | Court et intense. |
 | 41 | ✅ Et si on voyait le Wi-Fi ? ★★ | « Ta chambre est remplie de vagues lumineuses. » | Ondes, routeurs, villes. | Visuel unique. |
