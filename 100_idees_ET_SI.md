@@ -62,7 +62,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 53 | Et si tu avais une queue ? ★ | « Elle remue quand tu mens. » | Humour, corps. | Drôle. |
 | 54 | Et si les océans devenaient du soda ? ★ | « La mer pétille. Et elle colle. » | Écologie absurde. | Visuel. |
 | 55 | Et si tu pouvais arrêter le temps ? ★★ | « Tu claques des doigts. Le monde se fige. » | Usages, puis solitude. | Pouvoir rêvé. |
-| 56 | Et si tu restais éveillé pendant 11 jours ? ★★ | « Record réel : 264 heures. Voici ce qui arrive. » | Basé sur Randy Gardner. | Fait réel. |
+| 56 | ✅ Et si tu restais éveillé pendant 11 jours ? ★★ | « Record réel : 264 heures. Voici ce qui arrive. » | Basé sur Randy Gardner. | Fait réel. |
 | 57 | Et si tu mangeais du piment le plus fort du monde ? ★★ | « 3 secondes : ta langue prend feu. » | Effets, hôpital. | Défi viral. |
 | 58 | Et si on remplaçait les profs par des IA ? ★★ | « Ton prof IA connaît toutes tes excuses. » | École du futur. | Proche des jeunes. |
 | 59 | Et si les pyramides étaient construites aujourd'hui ? ★ | « Grues, laser, 2,3 millions de blocs. » | Coût, durée. | Histoire + chiffres. |
