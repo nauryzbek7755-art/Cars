@@ -1,0 +1,11 @@
+for i in range(1,10): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+[place(tick(1600),0.2+k*0.5,0.4) for k in range(7)]; place(ding(1046),wfn(0,'cinquante'),0.5); place(thud(45,0.8),wfn(0,'trois'),0.8)
+place(rise(1.4),S[1],0.5); place(thud(38,1.0),wfn(1,'temps'),1.0)
+place(pop(),wfn(2,'quarante'),0.7); place(pop(),wfn(2,'deux'),0.7); place(pop(),wfn(2,'trois'),0.7)
+place(thud(50,0.6),wfn(3,'six'),0.8); place(thud(50,0.6),wfn(3,'deux'),0.8)
+place(click(),wfn(4,'patron'),0.6); place(ding(880),wfn(4,'litteralement'),0.6)
+place(ding(1318),wfn(5,'siecles'),0.5); place(drone(2.5,48),wfn(5,"d'autres"),0.5); place(thud(40,0.8),wfn(5,'loyer'),0.8)
+[place(click(),S[6]+k*0.12,0.35) for k in range(16)]; place(thud(55,0.5),wfn(6,'jetes'),0.8)
+place(whoosh(0.6,0.8),wfn(7,'temps'),0.7); place(thud(40,0.9),wfn(7,'volee'),0.9)
+place(drone(5.0,52),S[8],0.35); place(pop(),wfn(8,'travail'),0.6); place(pop(),wfn(8,'ecran'),0.6); place(pop(),wfn(8,'trajets'),0.6)
+[place(tick(1400 if k%2 else 1000),S[9]+k*0.5,0.7) for k in range(9)]
