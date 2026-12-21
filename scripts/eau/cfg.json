@@ -1,0 +1,1 @@
+{"vo":"vo","gap":0.15,"tail":0.9,"suby":1380,"music_style":"cinematic","bpm":100,"root":36,"drop":4.0,"seed":77,"musvol":0.0,"voicefx":"highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=100:makeup=3,alimiter=limit=0.9","shots":{},"breaks":[],"gaps":{},"keywords":[]}
