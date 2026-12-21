@@ -1,0 +1,43 @@
+// ===== Et si tu ne mangeais que des fast-foods pendant 30 jours ? =====
+const KEY=['burger','frites','soda','paradis','fast-foods','trente','ventre','bruits','fond',"t'effondres",'foie',"d'accord",'tout','triste','faim','salade','rever','2004','onze','kilos','an','reperdre'];
+const LBL=['JOUR 1','30 J','JOUR 3','JOUR 5','JOUR 9','JOUR 15','JOUR 20','2004','APRÈS'];
+const sc=(s_,x,y,inner)=>`<g transform="translate(${x},${y}) scale(${s_})">${inner}</g>`;
+function tray(x,y,s_,t){return `<g transform="translate(${x},${y}) scale(${s_})" filter="url(#ds)"><rect x="-260" y="-20" width="520" height="60" rx="20" fill="#e8402a" stroke="#16083a" stroke-width="7"/>${sc(1.3,-150,-90,food(0,0,0))}${sc(1.3,30,-110,food(0,0,1))}${can(190,-120,0.7,0)}</g>`}
+function liver(x,y,s_,t,mood){return `<g transform="translate(${x},${y}) scale(${s_})" filter="url(#ds)"><path d="M-220,-40 Q-200,-160 -40,-150 Q120,-150 220,-90 Q260,-40 160,10 Q40,80 -60,120 Q-200,150 -220,-40Z" fill="#a8402a" stroke="#16083a" stroke-width="9"/>
+  <circle cx="-60" cy="-50" r="22" fill="#fff"/><circle cx="40" cy="-50" r="22" fill="#fff"/><circle cx="-56" cy="-46" r="11" fill="#16083a"/><circle cx="44" cy="-46" r="11" fill="#16083a"/><path d="M-95,-90 l60,22 M75,-90 l-60,22" stroke="#16083a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-40,20 q30,-24 60,0" stroke="#16083a" stroke-width="10" fill="none"/><path d="M-200,40 l-80,-40 M200,-20 l70,-50" stroke="#a8402a" stroke-width="30" stroke-linecap="round"/></g>`}
+function salad(x,y,s_){return `<g transform="translate(${x},${y}) scale(${s_})" filter="url(#ds)"><path d="M-160,0 h320 q-20,130 -160,130 q-140,0 -160,-130Z" fill="#fff" stroke="#16083a" stroke-width="8"/>${[-110,-50,10,70,120].map((a,k)=>`<ellipse cx="${a}" cy="${-20-(k%2)*20}" rx="60" ry="34" fill="${k%2?'#3cd070':'#2a9a4a'}" stroke="#16083a" stroke-width="5"/>`).join('')}<circle cx="-30" cy="-40" r="22" fill="#ff3355" stroke="#16083a" stroke-width="5"/><circle cx="60" cy="-55" r="18" fill="#ff3355" stroke="#16083a" stroke-width="5"/></g>`}
+function cloudRain(x,y,t){let s=`<g transform="translate(${x},${y})"><ellipse cx="0" cy="0" rx="200" ry="80" fill="#7a7f9a"/><circle cx="-90" cy="-30" r="70" fill="#7a7f9a"/><circle cx="60" cy="-50" r="90" fill="#7a7f9a"/>`;for(let k=0;k<10;k++){const ph=(t*1.6+rnd(k))%1;s+=`<line x1="${-170+k*36}" y1="${60+ph*300}" x2="${-180+k*36}" y2="${100+ph*300}" stroke="#5ac8ff" stroke-width="7" opacity="${1-ph}"/>`;}return s+'</g>'}
+function bscale(x,y,kg,t){const a=-120+240*clamp(kg/15);return `<g transform="translate(${x},${y})" filter="url(#ds)"><rect x="-260" y="-90" width="520" height="200" rx="40" fill="#e8f0ff" stroke="#16083a" stroke-width="8"/><path d="M-150,10 A150,150 0 0,1 150,10" fill="none" stroke="#16083a" stroke-width="6"/><line x1="0" y1="10" x2="${Math.sin(a*Math.PI/180)*130}" y2="${10-Math.cos(a*Math.PI/180)*130}" stroke="#ff3355" stroke-width="10" stroke-linecap="round"/><text y="90" font-family="IB" font-size="56" fill="#16083a" text-anchor="middle">+${Math.round(kg)} KG</text></g>`}
+function render(t){
+  let i=0;for(let k=0;k<S.length-1;k++) if(t>=S[k]-0.1) i=k; const lt=t-S[i],D=S[i+1]-S[i];
+  const c={s:DEFS.replace('</defs>',TX+'</defs>'),ui:'',shake:0,capY:1500,zoom:1,zx:540,zy:960,cut:0};
+  const blink=(t%3.1)>2.98;
+  const glow=(col)=>`<rect width="1080" height="1920" fill="${col}"/>`+[...Array(12)].map((_,k)=>`<path d="M540,900 L${540+Math.cos(k*0.524+t*0.3)*1600},${900+Math.sin(k*0.524+t*0.3)*1600} L${540+Math.cos(k*0.524+0.2+t*0.3)*1600},${900+Math.sin(k*0.524+0.2+t*0.3)*1600}Z" fill="#fff" opacity=".18"/>`).join('');
+  if(i===0){const q=rel(0,"c'est");
+    if(lt<q){c.s+=`<rect width="1080" height="1920" fill="#ffd23a"/>`;const items=[['burger',0],['frites',1],['soda',2]];items.forEach(([w,f],k)=>{const p=back((lt-rel(0,w)+0.1)/0.3);if(p>0.02)c.ui+=f<2?sc(2.4*p,220+k*320,900,food(0,0,f)):can(860,900,1.3*p,10);});c.shake=0.1;c.capY=1400;}
+    else{c.cut=q;c.s+=glow('#ffb020')+H(540,1840,600,{t,mood:'happy',blink})+`<ellipse cx="540" cy="${1840-1.64*600-0.4*600}" rx="140" ry="30" fill="none" stroke="#fff6a0" stroke-width="18"/>`+tray(540,1250,1.1,t);c.ui+=badge('LE PARADIS',540,480,back((lt-rel(0,'paradis'))/0.3),'#fff',96);c.capY=1650;}}
+  else if(i===1){c.s+=`<rect width="1080" height="1920" fill="#e8402a"/>`;for(let k=0;k<14;k++){const ph=(t*0.5+rnd(k))%1;c.s+=sc(1,rnd(k+2)*1080,ph*2100-100,`<g transform="rotate(${t*100+k*40})">${food(0,0,k)}</g>`);}
+    c.ui+=`<text x="540" y="1000" font-family="IB" font-size="300" fill="#ffd23a" text-anchor="middle" paint-order="stroke" stroke="#16083a" stroke-width="20">${Math.round(30*ease((lt-rel(1,'trente')+0.5)/0.6))||''}</text>`+badge('JOURS',540,1150,back((lt-rel(1,'jours'))/0.3),'#fff',80);c.capY=1500;}
+  else if(i===2){const q=rel(2,'ton');c.s+=room(false,t)+`<g transform="translate(540,960) scale(1.5) translate(-540,-1060)">${H(540,1840,600,{t,mood:lt>q?'scared':'neutral',blink:false,armL:-30,armR:30})}</g>`;
+    if(lt>q){const W=['GRRR','BLOUP','GLOU'];W.forEach((w,k)=>{const p=back((lt-q-0.3-k*0.45)/0.25);if(p>0.02)c.ui+=`<g transform="translate(${[260,820,540][k]},${[1150,1250,1400][k]}) scale(${p}) rotate(${(k-1)*10})"><text font-family="IB" font-size="90" fill="#7a3a8a" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="14">${w}</text></g>`;});c.shake=Math.sin(t*25)>0.5?0.25:0.05;}c.capY=1700;}
+  else if(i===3){const q=rel(3,'une');
+    if(lt<q){c.s+=glow('#ff7ad9')+H(540,1820,600,{t,mood:'happy',armL:150,armR:-150,blink,walk:t*16});c.ui+=meter(540,520,ease((lt-rel(3,'energie'))/0.5),'ÉNERGIE','#3cff6b');c.shake=0.2;c.capY=1100;}
+    else{c.cut=q;c.s+=room(false,t)+bed(false)+`<g transform="translate(170,1330) rotate(90)">${H(0,0,440,{t,mood:'sad',blink:true})}</g>`+zzz(560,1150,t);c.ui+=meter(540,520,1-0.9*ease((lt-q)/0.7),'ÉNERGIE','#ff3355');c.capY=1700;}}
+  else if(i===4){const q=rel(4,'ton');c.s+=`<rect width="1080" height="1920" fill="#2a1050"/>`;
+    if(lt<q){c.s+=H(540,1840,620,{t,mood:'neutral',blink})+`<rect x="${540-0.2*620}" y="${1840-1.25*620}" width="${0.4*620}" height="${0.3*620}" rx="40" fill="#a8402a" opacity="${0.4+0.3*Math.sin(t*6)}"/>`;c.capY=1100;}
+    else{c.cut=q;c.s+=liver(540,880,1.5+0.03*Math.sin(t*8),t);c.ui+=speech(540,420,lt>rel(4,'mais')?'NON. NON. NON.':'NON.',back((lt-rel(4,"n'est"))/0.3),0,'#fff',90);c.shake=lt>rel(4,'mais')?0.25:0.05;c.capY=1500;}}
+  else if(i===5){c.s+=room(true,t)+H(540,1840,600,{t,mood:'sad',blink:false,armR:-60})+sc(1.3,760,1120,food(0,0,0))+cloudRain(540,560,t);
+    if(lt>rel(5,'et')) c.ui+=badge('ENCORE FAIM',540,1300,back((lt-rel(5,'faim'))/0.3),'#ffb020',80);c.capY=1650;}
+  else if(i===6){c.s+=glow('#3cd070')+H(330,1840,520,{t,mood:'wow',blink:false})+salad(700,980,1.6+0.05*Math.sin(t*4));for(let k=0;k<8;k++)c.ui+=`<text x="${520+rnd(k)*460}" y="${700+rnd(k+3)*500+Math.sin(t*4+k)*20}" font-family="IB" font-size="${50+rnd(k)*40}" fill="#fff">✦</text>`;
+    c.ui+=badge('UNE SALADE ?!',540,480,back((lt-rel(6,'salade'))/0.3),'#3cd070',90);c.capY=1650;}
+  else if(i===7){const q=rel(7,'resultat');
+    if(lt<q){c.s+=`<rect width="1080" height="1920" fill="#16083a"/><g filter="url(#ds)" transform="translate(540,820)"><rect x="-260" y="-60" width="520" height="320" rx="20" fill="#2a2a3a"/><path d="M-260,-60 l40,-120 h480 l-40,120Z" fill="#fff" stroke="#16083a" stroke-width="7"/>${[-160,-40,80,200].map(a=>`<path d="M${a},-180 l-40,120" stroke="#16083a" stroke-width="26"/>`).join('')}<text y="150" font-family="IB" font-size="150" fill="#ffd23a" text-anchor="middle">2004</text></g>`;c.ui+=badge('HISTOIRE VRAIE',540,1300,back((lt-rel(7,'vraiment'))/0.3),'#ff3355',80);c.capY=1550;}
+    else{c.cut=q;const kg=11*ease((lt-q-0.3)/1.4);c.s+=`<rect width="1080" height="1920" fill="#ffd23a"/>`+H(540,1395,520,{t,mood:'scared',blink:false})+bscale(540,1440,kg,t);c.shake=lt>rel(7,'onze')?0.15:0;c.capY=1780;}}
+  else if(i===8){const n=Math.min(14,Math.floor(ease(lt/D)*15));c.s+=park(t)+H(540,1820,600,{t,mood:'neutral',walk:t*12,blink});
+    c.ui+=`<g transform="translate(540,600)" filter="url(#ds)"><rect x="-230" y="-170" width="460" height="320" rx="30" fill="#fff" stroke="#16083a" stroke-width="8"/><rect x="-230" y="-170" width="460" height="80" rx="30" fill="#e8402a"/><text y="-112" font-family="IB" font-size="48" fill="#fff" text-anchor="middle">MOIS</text><text y="110" font-family="IB" font-size="200" fill="#16083a" text-anchor="middle">${n}</text></g>`;
+    if(lt>rel(8,'reperdre')) c.ui+=badge('+ D’UN AN',540,1000,back((lt-rel(8,'reperdre'))/0.3),'#ff3355',80);c.capY=1650;}
+  c.ui=clockHud(LBL[i],lt,i===0||LBL[i]!==LBL[i-1])+c.ui;
+  finish(t,i,lt,c);
+}
+render(0);

@@ -16,7 +16,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 7 | ✅ Et si tu buvais seulement de l'eau pendant 30 jours ? ★★★ | « Jour 3 : ton cerveau te supplie pour un soda. » | Peau, sommeil, énergie, dents, balance. | Transformation avant/après. |
 | 8 | ✅ Et si tout le monde voyait ton historique de recherche ? ★★★ | « 9 h, écran géant à l'école : ton historique s'affiche. » | Recherches de plus en plus gênantes. | Humour gênant, on attend la pire. |
 | 9 | ✅ Et si tu restais 1 an enfermé dans ta chambre ? ★★★ | « Jour 1 : tu te dis “tranquille”. » | Vitamine D, muscles, solitude, perception du temps. | Chiffres sur le corps, fin étonnante. |
-| 10 | Et si tu ne mangeais que des fast-foods pendant 30 jours ? ★★★ | « Jour 1 : tu es au paradis. Jour 9 : ton foie n'est pas d'accord. » | Effets jour par jour, basé sur des expériences réelles. | Dégoût et curiosité. |
+| 10 | ✅ Et si tu ne mangeais que des fast-foods pendant 30 jours ? ★★★ | « Jour 1 : tu es au paradis. Jour 9 : ton foie n'est pas d'accord. » | Effets jour par jour, basé sur des expériences réelles. | Dégoût et curiosité. |
 | 11 | Et si tu te réveillais dans le corps de ton prof ? ★★ | « Réveil. Tu as 47 ans, une cravate, et 32 copies à corriger. » | Journée vue de l'autre côté. | Relatable, humour. |
 | 12 | Et si les réseaux sociaux s'éteignaient pour toujours ? ★★ | « Minuit : TikTok, Insta, Snap… écran noir. » | Semaine 1 panique, mois 1 retour au réel. | Proche du quotidien des 16–25. |
 | 13 | Et si tu tombais dans un trou sans fond ? ★★ | « Tu tombes depuis 3 minutes. Et ça ne fait que commencer. » | Vitesse limite, temps, peur, fin. | Le suspense de la chute. |
