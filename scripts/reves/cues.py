@@ -1,0 +1,10 @@
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+[place(tick(1200),0.12+k*0.5,0.3) for k in range(4)]; place(ding(988),wfn(0,'sonne'),0.6); place(ding(784),wfn(0,'sonne')+0.3,0.6); place(drone(1.5,45),wfn(0,"c'est"),0.6); place(thud(40,0.8),wfn(0,'cauchemar'),0.8)
+[place(pop(),S[1]+0.2+k*0.15,0.4) for k in range(6)]; place(ding(1318),wfn(1,'reels'),0.5)
+place(whoosh(1.0,0.6),wfn(2,'vole'),0.6); place(pop(),wfn(2,'pyjama'),0.5)
+place(glitch(),wfn(3,'controle'),0.5); place(thud(70,0.4),wfn(3,'surprise'),0.6); place(rise(1.0),wfn(3,'tout'),0.3)
+place(hiss(2.6),S[4]+0.5,0.5); place(thud(35,1.2),wfn(4,'vraiment'),1.0)
+[place(click(),wfn(5,'dents')+k*0.2,0.5) for k in range(6)]; place(thud(70,0.4),wfn(5,'complets'),0.7)
+[place(tick(2000),S[6]+0.5+k*0.15,0.25) for k in range(12)]; place(pop(),wfn(6,'sprintent'),0.5)
+place(heart(),wfn(7,'bonbons'),0.4); [place(pop(),wfn(7,'au')+k*0.12,0.5) for k in range(7)]
+place(ding(1046),S[8]+0.1,0.4); [place(tick(1500),wfn(8,'dix')+k*0.3,0.3) for k in range(4)]; place(thud(50,0.6),wfn(8,'comme'),0.6)
