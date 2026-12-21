@@ -1,0 +1,11 @@
+for i in range(1,10): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+[place(click(),0.3+k*0.35,0.4) for k in range(6)]; place(ding(1046),wfn(0,'trois'),0.6)
+place(rise(1.4),S[1],0.5); place(thud(40,1.0),wfn(1,'parfaite'),1.0)
+place(pop(),wfn(2,'douze'),0.7); place(thud(60,0.4),wfn(2,'jeudi'),0.8); place(hiss(2.0),wfn(2,'pleuvait'),0.4); place(pop(),wfn(2,'pates'),0.6)
+[place(click(),S[3]+0.5+k*0.2,0.4) for k in range(5)]; place(thud(55,0.5),wfn(3,'vingt'),0.9); place(ding(1318),wfn(3,'vingt')+0.1,0.5)
+place(ding(880),wfn(4,'oublie'),0.5); place(pop(),wfn(4,'anniversaire'),0.6); place(click(),wfn(4,'replique'),0.9)
+place(drone(5.5,50),S[5],0.4); place(thud(40,0.8),wfn(5,'honte'),0.8); place(glitch(),wfn(5,'revis'),0.6)
+place(thud(60,0.4),wfn(6,'dispute'),0.8); place(thud(35,1.0),wfn(6,'rupture'),0.9); place(heart(),wfn(6,'rupture'),0.6)
+place(rise(1.2),S[7],0.4); place(ding(659),wfn(7,"l'hyp"),0.6); [place(tick(1600),wfn(7,'moins')+k*0.12,0.3) for k in range(12)]
+place(ding(784),wfn(8,'chance'),0.6); place(hiss(2.0),wfn(8,'pouvoir'),0.3)
+place(pop(),wfn(9,'mardi'),0.8); place(ding(1046),wfn(9,'dernier'),0.5)
