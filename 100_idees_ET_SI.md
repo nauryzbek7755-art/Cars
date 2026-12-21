@@ -26,7 +26,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 17 | ✅ Et si tu avais une mémoire parfaite ? ★★ | « Tu te souviens de chaque seconde depuis tes 3 ans. » | Super-pouvoir, puis fardeau (cas réels d'hypermnésie). | Pouvoir rêvé avec un twist. |
 | 18 | Et si ta voix devenait celle de ton pire ennemi ? ★ | « Tu ouvres la bouche… et c'est SA voix. » | Situations absurdes. | Humour. |
 | 19 | ✅ Et si tu ne pouvais plus avoir froid ? ★★ | « Tu sors en t-shirt à –20 °C. Et tu souris. » | Danger caché : plus d'alerte du corps. | Twist de survie. |
-| 20 | Et si les animaux pouvaient parler pendant 1 heure ? ★★ | « Ton chat ouvre la bouche : “Il faut qu'on parle.” » | Chat, chien, pigeon… révélations. | Drôle et mignon. |
+| 20 | ✅ Et si les animaux pouvaient parler pendant 1 heure ? ★★ | « Ton chat ouvre la bouche : “Il faut qu'on parle.” » | Chat, chien, pigeon… révélations. | Drôle et mignon. |
 | 21 | Et si tu étais la dernière personne à savoir lire ? ★ | « Panneaux, menus, messages : personne ne comprend. Sauf toi. » | Pouvoir et responsabilité. | Concept original. |
 | 22 | Et si on pouvait acheter du temps ? ★★ | « 1 heure de vie = 50 €. Les riches vivent 300 ans. » | Société, inégalités, choix. | Question morale. |
 | 23 | Et si tu ne pouvais parler que 100 mots par jour ? ★★ | « 7 h 01 : tu as déjà utilisé 12 mots. » | Choisir chaque mot. | Compteur qui baisse. |

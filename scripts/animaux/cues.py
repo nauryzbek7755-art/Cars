@@ -1,0 +1,11 @@
+for i in range(1,10): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(drone(4.0,55),0.1,0.35); place(thud(40,1.0),wfn(0,'il',1),0.9); place(pop(),wfn(0,'bouche'),0.6)
+[place(pop(),S[1]+0.2+k*0.3,0.5) for k in range(6)]; place(ding(1046),wfn(1,'heure'),0.6)
+place(heart(),wfn(2,'aime'),0.6); place(heart(),wfn(2,'encore'),0.6); place(heart(),wfn(2,'et'),0.6); [place(tick(1700),wfn(2,'pendant')+k*0.15,0.3) for k in range(12)]
+place(click(),wfn(3,'ma'),0.7); place(thud(50,0.6),wfn(3,'inacceptable'),0.9)
+[place(click(),S[4]+k*0.22,0.4) for k in range(8)]; place(drone(2.0,45),wfn(4,'on'),0.5); place(thud(38,1.0),wfn(4,'habites'),0.8)
+place(bubbles(2.5),S[5],0.6); place(glitch(),wfn(5,'en'),0.5)
+place(hiss(1.5),S[6],0.3); place(pop(),wfn(6,'frites'),0.7); place(thud(60,0.4),wfn(6,'avocat'),0.8); place(ding(784),wfn(6,'avocat')+0.1,0.4)
+[place(tick(1200),S[7]+k*0.1,0.35) for k in range(18)]; place(thud(45,0.6),wfn(7,'nulle'),0.8)
+place(rise(2.5),S[8],0.35)
+place(heart(),wfn(9,'aime'),0.6); place(ding(1318),wfn(9,'miaou'),0.6)
