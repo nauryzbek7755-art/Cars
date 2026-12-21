@@ -50,7 +50,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 41 | ✅ Et si on voyait le Wi-Fi ? ★★ | « Ta chambre est remplie de vagues lumineuses. » | Ondes, routeurs, villes. | Visuel unique. |
 | 42 | ✅ Et si tu vivais sur Mars pendant 1 mois ? ★★ | « Jour 1 : tu pèses 38 % de ton poids. » | Corps, radiation, solitude. | Science + aventure. |
 | 43 | Et si tout le monde avait le même visage ? ★ | « Ta mère, ton prof, le boulanger : même visage. » | Société, identité. | Bizarre. |
-| 44 | Et si tu restais 24 h dans le noir total ? ★★ | « Heure 6 : tu commences à voir des choses. » | Hallucinations, perception. | Frisson. |
+| 44 | ✅ Et si tu restais 24 h dans le noir total ? ★★ | « Heure 6 : tu commences à voir des choses. » | Hallucinations, perception. | Frisson. |
 | 45 | Et si tu entendais tout à 1 km ? ★ | « Tu entends ton voisin… du bâtiment d'en face. » | Super-ouïe, puis surcharge. | Pouvoir avec un twist. |
 | 46 | Et si les voitures disparaissaient de Paris ? ★★ | « Le périph' devient une piste de vélo. » | Ville, air, bruit. | Local FR. |
 | 47 | Et si tu étais immortel ? ★★ | « An 3 000 : tu as vu tous tes amis partir. » | Fin de la Terre, solitude. | Philosophique. |
