@@ -15,7 +15,7 @@ Vidéo n°34 de la liste `100_idees_ET_SI.md`. Pas d'appel à s'abonner, liker o
 - 34.9–39.8 s : au réveil, chrono 10:00… tout est OUBLIÉ.
 
 ## Description
-3 h du matin : on sonne. C'est ton cauchemar 😳 Et toi, tu as rêvé de quoi cette nuit ?
+3 h du matin : on sonne. C'est ton cauchemar 😳
 
 ## Hashtags (5)
 #etsi #reves #cauchemar #sommeil #pourtoi
