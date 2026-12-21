@@ -33,7 +33,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 24 | ✅ Et si ton reflet ne suivait plus tes gestes ? ★★ | « Tu lèves la main. Ton reflet, non. » | Horreur légère. | Frisson. |
 | 25 | ✅ Et si tu sautais d'un avion sans parachute… mais dans l'eau ? ★★ | « 4 000 mètres. Pas de parachute. Une piscine en bas. » | Physique de l'impact. | Suspense jusqu'à l'impact. |
 | 26 | Et si tu perdais ton odorat ? ★ | « Ton plat préféré n'a plus aucun goût. » | Goût, danger (fumée, gaz), émotions. | Fait méconnu. |
-| 27 | Et si tu marchais 10 000 pas par jour pendant 1 an ? ★★ | « Jour 1 : 3 400 pas. Ta montre se moque de toi. » | Corps, sommeil, humeur. | Transformation. |
+| 27 | ✅ Et si tu marchais 10 000 pas par jour pendant 1 an ? ★★ | « Jour 1 : 3 400 pas. Ta montre se moque de toi. » | Corps, sommeil, humeur. | Transformation. |
 | 28 | Et si tu pouvais voir la date de péremption des gens ? ★ | « Au-dessus de chaque tête : un chiffre. » | Choix moraux. | Mystère. |
 | 29 | Et si la Terre devenait carrée ? ★★ | « Les océans glissent vers le centre de chaque face. » | Gravité bizarre, climat. | Visuel fou. |
 | 30 | ✅ Et si tous les insectes disparaissaient ? ★★ | « Plus de moustiques. Génial ? Attends 1 an. » | Pollinisation, famine. | Retournement. |
