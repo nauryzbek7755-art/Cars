@@ -38,7 +38,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 29 | Et si la Terre devenait carrée ? ★★ | « Les océans glissent vers le centre de chaque face. » | Gravité bizarre, climat. | Visuel fou. |
 | 30 | ✅ Et si tous les insectes disparaissaient ? ★★ | « Plus de moustiques. Génial ? Attends 1 an. » | Pollinisation, famine. | Retournement. |
 | 31 | ✅ Et si tu buvais 10 cafés par jour ? ★★ | « Café n°4 : ton cœur fait un solo de batterie. » | Effets heure par heure. | Proche des étudiants. |
-| 32 | Et si l'école durait seulement 2 heures ? ★★ | « 8 h – 10 h. Et c'est fini. » | Avantages, pièges. | Rêve des 16–25. |
+| 32 | ✅ Et si l'école durait seulement 2 heures ? ★★ | « 8 h – 10 h. Et c'est fini. » | Avantages, pièges. | Rêve des 16–25. |
 | 33 | Et si tu tombais amoureux d'une IA ? ★★ | « Elle se souvient de tout. Elle répond en 0,2 seconde. » | Psychologie, solitude. | Sujet tendance. |
 | 34 | Et si les rêves devenaient réels pendant 1 nuit ? ★ | « 3 h du matin : ton cauchemar sonne à la porte. » | Rêves drôles et flippants. | Imaginaire. |
 | 35 | Et si tu ne pouvais plus oublier ? ★ | « Chaque gêne de ta vie, en 4K, pour toujours. » | Variante psychologique de la mémoire parfaite. | Relatable. |
