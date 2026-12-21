@@ -1,0 +1,10 @@
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(hiss(4.6),0.1,0.35); place(thud(45,0.7),wfn(0,'parachute'),0.8); place(ding(880),wfn(0,'piscine'),0.5)
+place(whoosh(1.0,1.0),wfn(1,'avion'),0.8); place(hiss(2.0),S[1]+0.5,0.5)
+place(rise(2.5),S[2],0.6); place(hiss(4.5),S[2],0.6); place(thud(50,0.5),wfn(2,'vite'),0.7)
+place(hiss(4.2),S[3],0.8); [place(tick(1500),S[3]+0.3+k*0.5,0.4) for k in range(4)]
+place(hiss(3.8),S[4],0.6); place(rise(3.5),S[4]+0.2,0.6); place(pop(),wfn(4,'mou'),0.6)
+place(thud(30,2.0),wfn(5,'erreur'),1.0); place(glitch(),wfn(5,'erreur'),0.6); place(thud(45,1.0),wfn(5,'beton'),1.0)
+place(drone(4.0,50),S[6],0.4); place(thud(40,0.8),wfn(6,'personne'),0.7)
+place(ding(784),wfn(7,'seize'),0.5); place(hiss(2.5),wfn(7,'un'),0.4); place(whoosh(0.8,0.8),wfn(7,'dans'),0.7); place(thud(60,0.5),wfn(7,'dans')+1.0,0.6); place(ding(1318),wfn(7,'survecu'),0.6)
+place(ding(1046),wfn(8,'chute'),0.5); place(thud(38,1.2),wfn(8,'arret'),1.0)

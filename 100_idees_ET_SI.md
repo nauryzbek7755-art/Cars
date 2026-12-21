@@ -31,7 +31,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 22 | ✅ Et si on pouvait acheter du temps ? ★★ | « 1 heure de vie = 50 €. Les riches vivent 300 ans. » | Société, inégalités, choix. | Question morale. |
 | 23 | ✅ Et si tu ne pouvais parler que 100 mots par jour ? ★★ | « 7 h 01 : tu as déjà utilisé 12 mots. » | Choisir chaque mot. | Compteur qui baisse. |
 | 24 | ✅ Et si ton reflet ne suivait plus tes gestes ? ★★ | « Tu lèves la main. Ton reflet, non. » | Horreur légère. | Frisson. |
-| 25 | Et si tu sautais d'un avion sans parachute… mais dans l'eau ? ★★ | « 4 000 mètres. Pas de parachute. Une piscine en bas. » | Physique de l'impact. | Suspense jusqu'à l'impact. |
+| 25 | ✅ Et si tu sautais d'un avion sans parachute… mais dans l'eau ? ★★ | « 4 000 mètres. Pas de parachute. Une piscine en bas. » | Physique de l'impact. | Suspense jusqu'à l'impact. |
 | 26 | Et si tu perdais ton odorat ? ★ | « Ton plat préféré n'a plus aucun goût. » | Goût, danger (fumée, gaz), émotions. | Fait méconnu. |
 | 27 | Et si tu marchais 10 000 pas par jour pendant 1 an ? ★★ | « Jour 1 : 3 400 pas. Ta montre se moque de toi. » | Corps, sommeil, humeur. | Transformation. |
 | 28 | Et si tu pouvais voir la date de péremption des gens ? ★ | « Au-dessus de chaque tête : un chiffre. » | Choix moraux. | Mystère. |
