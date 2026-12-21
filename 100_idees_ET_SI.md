@@ -12,7 +12,7 @@ Les idées sont triées par attrait estimé pour les 16–25 ans (★★★ = to
 | 3 | ✅ Et si ton crush entendait tes pensées pendant 10 secondes ? ★★★ | « Tu as 10 secondes. Elle entend TOUT ce que tu penses. » | Compte à rebours, pensées qui dérapent, panique. | Compte à rebours, et une chute drôle. |
 | 4 | ✅ Et si tu ne dormais que 4 h par nuit pendant une semaine ? ★★★ | « Nuit 1 : tu te sens bien. C'est un piège. » | Microsommeils, mémoire, humeur, appétit, jour par jour. | Progression jour par jour, chiffres choc. |
 | 5 | ✅ Et si l'argent disparaissait demain matin ? ★★★ | « 7 h : ta carte bancaire ne marche plus. Ni celle des autres. » | Troc, chaos au supermarché, nouvelle valeur des objets. | On veut savoir ce qui vaut le plus à la fin. |
-| 6 | Et si une IA devenait plus intelligente que tous les humains ? ★★★ | « Elle a mis 4 secondes à lire tout Internet. » | Elle résout des maladies, puis devient imprévisible. | Peur et fascination. |
+| 6 | ✅ Et si une IA devenait plus intelligente que tous les humains ? ★★★ | « Elle a mis 4 secondes à lire tout Internet. » | Elle résout des maladies, puis devient imprévisible. | Peur et fascination. |
 | 7 | Et si tu buvais seulement de l'eau pendant 30 jours ? ★★★ | « Jour 3 : ton cerveau te supplie pour un soda. » | Peau, sommeil, énergie, dents, balance. | Transformation avant/après. |
 | 8 | Et si tout le monde voyait ton historique de recherche ? ★★★ | « 9 h, écran géant à l'école : ton historique s'affiche. » | Recherches de plus en plus gênantes. | Humour gênant, on attend la pire. |
 | 9 | Et si tu restais 1 an enfermé dans ta chambre ? ★★★ | « Jour 1 : tu te dis “tranquille”. » | Vitamine D, muscles, solitude, perception du temps. | Chiffres sur le corps, fin étonnante. |
