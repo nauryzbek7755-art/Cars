@@ -1,0 +1,10 @@
+for i in range(1,9): place(whoosh(0.4,0.7),S[i]-0.15,0.8)
+place(tick(1500),wfn(0,'minuit'),0.6); [place(pop(),wfn(0,w),0.8) for w in ['tiktok','insta','snap']]; place(glitch(),wfn(0,'ecran'),1.0); place(thud(35,1.4),wfn(0,'noir'),1.1); place(drone(1.5,45),wfn(0,'pour'),0.7)
+[place(glitch()*0.6,S[1]+k*0.15,0.5) for k in range(9)]; [place(thud(60,0.3),S[1]+0.4+k*0.15,0.3) for k in range(9)]
+[place(click(),S[2]+0.1+k*0.29,0.9) for k in range(12)]; place(ding(660),wfn(2,'par'),0.6)
+place(glitch(),wfn(3,'pour'),0.4); [place(tick(440)*0.8,wfn(3,'appeler')-0.4+k*0.0,0.0) for k in range(1)]; place(ding(880),wfn(3,'appeler'),0.5); place(pop(),wfn(3,'avec'),0.7)
+place(click(),wfn(4,'photo'),1.0); place(hiss(0.3),wfn(4,'photo'),0.6); place(glitch(),wfn(4,'et'),0.5)
+place(stretch(1.2),wfn(5,'influenceurs'),0.6); place(thud(45,0.6),wfn(5,'travail'),0.7)
+[place(hiss(0.25)*0.6,S[6]+0.8+k*0.625,0.4) for k in range(8)]; place(ding(1318),wfn(6,'entier'),0.7)
+[place(tick(1600),wfn(7,'deux')-0.2+k*0.08,0.4) for k in range(10)]; place(ding(1047),wfn(7,'demie'),0.6)
+place(rise(1.2),wfn(8,'tu')-0.2,0.4); place(bubbles(1.2),wfn(8,'tu'),0.5); place(ding(784),wfn(8,'leger'),0.8)
